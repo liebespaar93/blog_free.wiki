@@ -1,1 +1,1 @@
-[규정](/#규정)
+[규정](https://github.com/liebespaar93/liebespaar93.github.io/wiki/#규정)
